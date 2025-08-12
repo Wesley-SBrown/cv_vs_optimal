@@ -1,0 +1,25 @@
+# .gitignore
+
+# Ignore the batches folder
+batches/
+
+requirements.txt
+
+# Ignore test exploration nb
+exploration.ipynb
+
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore Python bytecode files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore virtual environment folders
+venv/
+env/
+
+# Ignore environment configuration files 
+.env
